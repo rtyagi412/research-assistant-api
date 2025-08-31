@@ -1,0 +1,1415 @@
+2025-08-31 09:29:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 09:29:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 09:29:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 09:29:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 09:29:46 IST)" executed successfully
+2025-08-31 09:29:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 09:29:56 IST)" (scheduled at 2025-08-31 09:29:46.468823+05:30)
+2025-08-31 09:29:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 09:29:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 09:29:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 09:29:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 09:29:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 09:29:56 IST)" executed successfully
+2025-08-31 09:29:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 09:30:06 IST)" (scheduled at 2025-08-31 09:29:56.468823+05:30)
+2025-08-31 09:29:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 09:29:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 09:29:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 09:29:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 09:29:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 09:30:06 IST)" executed successfully
+2025-08-31 09:30:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 09:30:16 IST)" (scheduled at 2025-08-31 09:30:06.468823+05:30)
+2025-08-31 09:30:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 09:30:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 09:30:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 09:30:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 09:30:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 09:30:16 IST)" executed successfully
+2025-08-31 10:31:07 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:31:16 IST)" (scheduled at 2025-08-31 10:31:06.468823+05:30)
+2025-08-31 10:31:11 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:31:12 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:31:12 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:31:12 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:31:12 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:31:16 IST)" executed successfully
+2025-08-31 10:31:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:31:26 IST)" (scheduled at 2025-08-31 10:31:16.468823+05:30)
+2025-08-31 10:31:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:31:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:31:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:31:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:31:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:31:26 IST)" executed successfully
+2025-08-31 10:31:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:31:36 IST)" (scheduled at 2025-08-31 10:31:26.468823+05:30)
+2025-08-31 10:31:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:31:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:31:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:31:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:31:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:31:36 IST)" executed successfully
+2025-08-31 10:31:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:31:46 IST)" (scheduled at 2025-08-31 10:31:36.468823+05:30)
+2025-08-31 10:31:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:31:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:31:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:31:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:31:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:31:46 IST)" executed successfully
+2025-08-31 10:31:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:31:56 IST)" (scheduled at 2025-08-31 10:31:46.468823+05:30)
+2025-08-31 10:31:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:31:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:31:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:31:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:31:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:31:56 IST)" executed successfully
+2025-08-31 10:31:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:32:06 IST)" (scheduled at 2025-08-31 10:31:56.468823+05:30)
+2025-08-31 10:31:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:31:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:31:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:31:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:31:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:32:06 IST)" executed successfully
+2025-08-31 10:32:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:32:16 IST)" (scheduled at 2025-08-31 10:32:06.468823+05:30)
+2025-08-31 10:32:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:32:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:32:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:32:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:32:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:32:16 IST)" executed successfully
+2025-08-31 10:32:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:32:26 IST)" (scheduled at 2025-08-31 10:32:16.468823+05:30)
+2025-08-31 10:32:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:32:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:32:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:32:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:32:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:32:26 IST)" executed successfully
+2025-08-31 10:32:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:32:36 IST)" (scheduled at 2025-08-31 10:32:26.468823+05:30)
+2025-08-31 10:32:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:32:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:32:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:32:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:32:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:32:36 IST)" executed successfully
+2025-08-31 10:32:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:32:46 IST)" (scheduled at 2025-08-31 10:32:36.468823+05:30)
+2025-08-31 10:32:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:32:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:32:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:32:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:32:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:32:46 IST)" executed successfully
+2025-08-31 10:32:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:32:56 IST)" (scheduled at 2025-08-31 10:32:46.468823+05:30)
+2025-08-31 10:32:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:32:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:32:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:32:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:32:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:32:56 IST)" executed successfully
+2025-08-31 10:32:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:33:06 IST)" (scheduled at 2025-08-31 10:32:56.468823+05:30)
+2025-08-31 10:32:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:32:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:32:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:32:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:32:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:33:06 IST)" executed successfully
+2025-08-31 10:33:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:33:16 IST)" (scheduled at 2025-08-31 10:33:06.468823+05:30)
+2025-08-31 10:33:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:33:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:33:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:33:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:33:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:33:16 IST)" executed successfully
+2025-08-31 10:33:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:33:26 IST)" (scheduled at 2025-08-31 10:33:16.468823+05:30)
+2025-08-31 10:33:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:33:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:33:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:33:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:33:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:33:26 IST)" executed successfully
+2025-08-31 10:33:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:33:36 IST)" (scheduled at 2025-08-31 10:33:26.468823+05:30)
+2025-08-31 10:33:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:33:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:33:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:33:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:33:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:33:36 IST)" executed successfully
+2025-08-31 10:33:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:33:46 IST)" (scheduled at 2025-08-31 10:33:36.468823+05:30)
+2025-08-31 10:33:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:33:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:33:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:33:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:33:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:33:46 IST)" executed successfully
+2025-08-31 10:33:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:33:56 IST)" (scheduled at 2025-08-31 10:33:46.468823+05:30)
+2025-08-31 10:33:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:33:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:33:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:33:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:33:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:33:56 IST)" executed successfully
+2025-08-31 10:33:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:34:06 IST)" (scheduled at 2025-08-31 10:33:56.468823+05:30)
+2025-08-31 10:33:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:33:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:33:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:33:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:33:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:34:06 IST)" executed successfully
+2025-08-31 10:34:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:34:16 IST)" (scheduled at 2025-08-31 10:34:06.468823+05:30)
+2025-08-31 10:34:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:34:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:34:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:34:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:34:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:34:16 IST)" executed successfully
+2025-08-31 10:34:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:34:26 IST)" (scheduled at 2025-08-31 10:34:16.468823+05:30)
+2025-08-31 10:34:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:34:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:34:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:34:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:34:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:34:26 IST)" executed successfully
+2025-08-31 10:34:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:34:36 IST)" (scheduled at 2025-08-31 10:34:26.468823+05:30)
+2025-08-31 10:34:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:34:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:34:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:34:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:34:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:34:36 IST)" executed successfully
+2025-08-31 10:34:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:34:46 IST)" (scheduled at 2025-08-31 10:34:36.468823+05:30)
+2025-08-31 10:34:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:34:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:34:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:34:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:34:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:34:46 IST)" executed successfully
+2025-08-31 10:34:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:34:56 IST)" (scheduled at 2025-08-31 10:34:46.468823+05:30)
+2025-08-31 10:34:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:34:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:34:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:34:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:34:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:34:56 IST)" executed successfully
+2025-08-31 10:34:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:35:06 IST)" (scheduled at 2025-08-31 10:34:56.468823+05:30)
+2025-08-31 10:34:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:34:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:34:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:34:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:34:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:35:06 IST)" executed successfully
+2025-08-31 10:35:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:35:16 IST)" (scheduled at 2025-08-31 10:35:06.468823+05:30)
+2025-08-31 10:35:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:35:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:35:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:35:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:35:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:35:16 IST)" executed successfully
+2025-08-31 10:35:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:35:26 IST)" (scheduled at 2025-08-31 10:35:16.468823+05:30)
+2025-08-31 10:35:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:35:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:35:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:35:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:35:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:35:26 IST)" executed successfully
+2025-08-31 10:35:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:35:36 IST)" (scheduled at 2025-08-31 10:35:26.468823+05:30)
+2025-08-31 10:35:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:35:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:35:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:35:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:35:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:35:36 IST)" executed successfully
+2025-08-31 10:35:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:35:46 IST)" (scheduled at 2025-08-31 10:35:36.468823+05:30)
+2025-08-31 10:35:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:35:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:35:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:35:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:35:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:35:46 IST)" executed successfully
+2025-08-31 10:35:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:35:56 IST)" (scheduled at 2025-08-31 10:35:46.468823+05:30)
+2025-08-31 10:35:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:35:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:35:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:35:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:35:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:35:56 IST)" executed successfully
+2025-08-31 10:35:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:36:06 IST)" (scheduled at 2025-08-31 10:35:56.468823+05:30)
+2025-08-31 10:35:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:35:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:35:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:35:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:35:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:36:06 IST)" executed successfully
+2025-08-31 10:36:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:36:16 IST)" (scheduled at 2025-08-31 10:36:06.468823+05:30)
+2025-08-31 10:36:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:36:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:36:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:36:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:36:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:36:16 IST)" executed successfully
+2025-08-31 10:36:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:36:26 IST)" (scheduled at 2025-08-31 10:36:16.468823+05:30)
+2025-08-31 10:36:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:36:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:36:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:36:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:36:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:36:26 IST)" executed successfully
+2025-08-31 10:36:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:36:36 IST)" (scheduled at 2025-08-31 10:36:26.468823+05:30)
+2025-08-31 10:36:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:36:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:36:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:36:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:36:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:36:36 IST)" executed successfully
+2025-08-31 10:36:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:36:46 IST)" (scheduled at 2025-08-31 10:36:36.468823+05:30)
+2025-08-31 10:36:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:36:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:36:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:36:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:36:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:36:46 IST)" executed successfully
+2025-08-31 10:36:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:36:56 IST)" (scheduled at 2025-08-31 10:36:46.468823+05:30)
+2025-08-31 10:36:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:36:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:36:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:36:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:36:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:36:56 IST)" executed successfully
+2025-08-31 10:36:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:37:06 IST)" (scheduled at 2025-08-31 10:36:56.468823+05:30)
+2025-08-31 10:36:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:36:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:36:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:36:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:36:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:37:06 IST)" executed successfully
+2025-08-31 10:37:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:37:16 IST)" (scheduled at 2025-08-31 10:37:06.468823+05:30)
+2025-08-31 10:37:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:37:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:37:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:37:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:37:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:37:16 IST)" executed successfully
+2025-08-31 10:37:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:37:26 IST)" (scheduled at 2025-08-31 10:37:16.468823+05:30)
+2025-08-31 10:37:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:37:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:37:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:37:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:37:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:37:26 IST)" executed successfully
+2025-08-31 10:37:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:37:36 IST)" (scheduled at 2025-08-31 10:37:26.468823+05:30)
+2025-08-31 10:37:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:37:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:37:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:37:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:37:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:37:36 IST)" executed successfully
+2025-08-31 10:37:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:37:46 IST)" (scheduled at 2025-08-31 10:37:36.468823+05:30)
+2025-08-31 10:37:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:37:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:37:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:37:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:37:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:37:46 IST)" executed successfully
+2025-08-31 10:37:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:37:56 IST)" (scheduled at 2025-08-31 10:37:46.468823+05:30)
+2025-08-31 10:37:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:37:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:37:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:37:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:37:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:37:56 IST)" executed successfully
+2025-08-31 10:37:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:38:06 IST)" (scheduled at 2025-08-31 10:37:56.468823+05:30)
+2025-08-31 10:37:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:37:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:37:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:37:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:37:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:38:06 IST)" executed successfully
+2025-08-31 10:38:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:38:16 IST)" (scheduled at 2025-08-31 10:38:06.468823+05:30)
+2025-08-31 10:38:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:38:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:38:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:38:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:38:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:38:16 IST)" executed successfully
+2025-08-31 10:38:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:38:26 IST)" (scheduled at 2025-08-31 10:38:16.468823+05:30)
+2025-08-31 10:38:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:38:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:38:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:38:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:38:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:38:26 IST)" executed successfully
+2025-08-31 10:38:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:38:36 IST)" (scheduled at 2025-08-31 10:38:26.468823+05:30)
+2025-08-31 10:38:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:38:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:38:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:38:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:38:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:38:36 IST)" executed successfully
+2025-08-31 10:38:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:38:46 IST)" (scheduled at 2025-08-31 10:38:36.468823+05:30)
+2025-08-31 10:38:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:38:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:38:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:38:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:38:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:38:46 IST)" executed successfully
+2025-08-31 10:38:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:38:56 IST)" (scheduled at 2025-08-31 10:38:46.468823+05:30)
+2025-08-31 10:38:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:38:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:38:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:38:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:38:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:38:56 IST)" executed successfully
+2025-08-31 10:38:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:39:06 IST)" (scheduled at 2025-08-31 10:38:56.468823+05:30)
+2025-08-31 10:38:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:38:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:38:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:38:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:38:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:39:06 IST)" executed successfully
+2025-08-31 10:39:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:39:16 IST)" (scheduled at 2025-08-31 10:39:06.468823+05:30)
+2025-08-31 10:39:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:39:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:39:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:39:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:39:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:39:16 IST)" executed successfully
+2025-08-31 10:39:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:39:26 IST)" (scheduled at 2025-08-31 10:39:16.468823+05:30)
+2025-08-31 10:39:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:39:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:39:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:39:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:39:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:39:26 IST)" executed successfully
+2025-08-31 10:39:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:39:36 IST)" (scheduled at 2025-08-31 10:39:26.468823+05:30)
+2025-08-31 10:39:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:39:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:39:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:39:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:39:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:39:36 IST)" executed successfully
+2025-08-31 10:39:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:39:46 IST)" (scheduled at 2025-08-31 10:39:36.468823+05:30)
+2025-08-31 10:39:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:39:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:39:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:39:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:39:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:39:46 IST)" executed successfully
+2025-08-31 10:39:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:39:56 IST)" (scheduled at 2025-08-31 10:39:46.468823+05:30)
+2025-08-31 10:39:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:39:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:39:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:39:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:39:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:39:56 IST)" executed successfully
+2025-08-31 10:39:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:40:06 IST)" (scheduled at 2025-08-31 10:39:56.468823+05:30)
+2025-08-31 10:39:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:39:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:39:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:39:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:39:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:40:06 IST)" executed successfully
+2025-08-31 10:40:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:40:16 IST)" (scheduled at 2025-08-31 10:40:06.468823+05:30)
+2025-08-31 10:40:06 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:40:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:40:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:40:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:40:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:40:16 IST)" executed successfully
+2025-08-31 10:40:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:40:26 IST)" (scheduled at 2025-08-31 10:40:16.468823+05:30)
+2025-08-31 10:40:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:40:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:40:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:40:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:40:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:40:26 IST)" executed successfully
+2025-08-31 10:40:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:40:36 IST)" (scheduled at 2025-08-31 10:40:26.468823+05:30)
+2025-08-31 10:40:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:40:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:40:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:40:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:40:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:40:36 IST)" executed successfully
+2025-08-31 10:40:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:40:46 IST)" (scheduled at 2025-08-31 10:40:36.468823+05:30)
+2025-08-31 10:40:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:40:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:40:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:40:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:40:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:40:46 IST)" executed successfully
+2025-08-31 10:40:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:40:56 IST)" (scheduled at 2025-08-31 10:40:46.468823+05:30)
+2025-08-31 10:40:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:40:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:40:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:40:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:40:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:40:56 IST)" executed successfully
+2025-08-31 10:40:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:41:06 IST)" (scheduled at 2025-08-31 10:40:56.468823+05:30)
+2025-08-31 10:40:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:40:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:40:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:40:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:40:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:41:06 IST)" executed successfully
+2025-08-31 10:41:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:41:16 IST)" (scheduled at 2025-08-31 10:41:06.468823+05:30)
+2025-08-31 10:41:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:41:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:41:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:41:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:41:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:41:16 IST)" executed successfully
+2025-08-31 10:41:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:41:26 IST)" (scheduled at 2025-08-31 10:41:16.468823+05:30)
+2025-08-31 10:41:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:41:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:41:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:41:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:41:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:41:26 IST)" executed successfully
+2025-08-31 10:54:29 - apscheduler.executors.default - WARNING - Run time of job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:54:36 IST)" was missed by 0:00:02.635388
+2025-08-31 10:54:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:54:46 IST)" (scheduled at 2025-08-31 10:54:36.468823+05:30)
+2025-08-31 10:54:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:54:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:54:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:54:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:54:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:54:46 IST)" executed successfully
+2025-08-31 10:54:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:54:56 IST)" (scheduled at 2025-08-31 10:54:46.468823+05:30)
+2025-08-31 10:54:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:54:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:54:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:54:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:54:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:54:56 IST)" executed successfully
+2025-08-31 10:54:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:55:06 IST)" (scheduled at 2025-08-31 10:54:56.468823+05:30)
+2025-08-31 10:54:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:54:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:54:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:54:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:54:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:55:06 IST)" executed successfully
+2025-08-31 10:55:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:55:16 IST)" (scheduled at 2025-08-31 10:55:06.468823+05:30)
+2025-08-31 10:55:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:55:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:55:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:55:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:55:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:55:16 IST)" executed successfully
+2025-08-31 10:55:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:55:26 IST)" (scheduled at 2025-08-31 10:55:16.468823+05:30)
+2025-08-31 10:55:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:55:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:55:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:55:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:55:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:55:26 IST)" executed successfully
+2025-08-31 10:55:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:55:36 IST)" (scheduled at 2025-08-31 10:55:26.468823+05:30)
+2025-08-31 10:55:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:55:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:55:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:55:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:55:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:55:36 IST)" executed successfully
+2025-08-31 10:55:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:55:46 IST)" (scheduled at 2025-08-31 10:55:36.468823+05:30)
+2025-08-31 10:55:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:55:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:55:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:55:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:55:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:55:46 IST)" executed successfully
+2025-08-31 10:55:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:55:56 IST)" (scheduled at 2025-08-31 10:55:46.468823+05:30)
+2025-08-31 10:55:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:55:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:55:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:55:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:55:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:55:56 IST)" executed successfully
+2025-08-31 10:55:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:56:06 IST)" (scheduled at 2025-08-31 10:55:56.468823+05:30)
+2025-08-31 10:55:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:55:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:55:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:55:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:55:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:56:06 IST)" executed successfully
+2025-08-31 10:56:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:56:16 IST)" (scheduled at 2025-08-31 10:56:06.468823+05:30)
+2025-08-31 10:56:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:56:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:56:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:56:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:56:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:56:16 IST)" executed successfully
+2025-08-31 10:56:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:56:26 IST)" (scheduled at 2025-08-31 10:56:16.468823+05:30)
+2025-08-31 10:56:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:56:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:56:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:56:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:56:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:56:26 IST)" executed successfully
+2025-08-31 10:56:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:56:36 IST)" (scheduled at 2025-08-31 10:56:26.468823+05:30)
+2025-08-31 10:56:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:56:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:56:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:56:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:56:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:56:36 IST)" executed successfully
+2025-08-31 10:56:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:56:46 IST)" (scheduled at 2025-08-31 10:56:36.468823+05:30)
+2025-08-31 10:56:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:56:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:56:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:56:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:56:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:56:46 IST)" executed successfully
+2025-08-31 10:56:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:56:56 IST)" (scheduled at 2025-08-31 10:56:46.468823+05:30)
+2025-08-31 10:56:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:56:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:56:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:56:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:56:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:56:56 IST)" executed successfully
+2025-08-31 10:56:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:57:06 IST)" (scheduled at 2025-08-31 10:56:56.468823+05:30)
+2025-08-31 10:56:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:57:00 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:57:00 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:57:00 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:57:00 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:57:06 IST)" executed successfully
+2025-08-31 10:57:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:57:16 IST)" (scheduled at 2025-08-31 10:57:06.468823+05:30)
+2025-08-31 10:57:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:57:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:57:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:57:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:57:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:57:16 IST)" executed successfully
+2025-08-31 10:57:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:57:26 IST)" (scheduled at 2025-08-31 10:57:16.468823+05:30)
+2025-08-31 10:57:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:57:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:57:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:57:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:57:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:57:26 IST)" executed successfully
+2025-08-31 10:57:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:57:36 IST)" (scheduled at 2025-08-31 10:57:26.468823+05:30)
+2025-08-31 10:57:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:57:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:57:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:57:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:57:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:57:36 IST)" executed successfully
+2025-08-31 10:57:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:57:46 IST)" (scheduled at 2025-08-31 10:57:36.468823+05:30)
+2025-08-31 10:57:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:57:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:57:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:57:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:57:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:57:46 IST)" executed successfully
+2025-08-31 10:57:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:57:56 IST)" (scheduled at 2025-08-31 10:57:46.468823+05:30)
+2025-08-31 10:57:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:57:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:57:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:57:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:57:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:57:56 IST)" executed successfully
+2025-08-31 10:57:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:58:06 IST)" (scheduled at 2025-08-31 10:57:56.468823+05:30)
+2025-08-31 10:57:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:57:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:57:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:57:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:57:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:58:06 IST)" executed successfully
+2025-08-31 10:58:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:58:16 IST)" (scheduled at 2025-08-31 10:58:06.468823+05:30)
+2025-08-31 10:58:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:58:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:58:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:58:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:58:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:58:16 IST)" executed successfully
+2025-08-31 10:58:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:58:26 IST)" (scheduled at 2025-08-31 10:58:16.468823+05:30)
+2025-08-31 10:58:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:58:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:58:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:58:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:58:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:58:26 IST)" executed successfully
+2025-08-31 10:58:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:58:36 IST)" (scheduled at 2025-08-31 10:58:26.468823+05:30)
+2025-08-31 10:58:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:58:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:58:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:58:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:58:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:58:36 IST)" executed successfully
+2025-08-31 10:58:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:58:46 IST)" (scheduled at 2025-08-31 10:58:36.468823+05:30)
+2025-08-31 10:58:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:58:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:58:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:58:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:58:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:58:46 IST)" executed successfully
+2025-08-31 10:58:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:58:56 IST)" (scheduled at 2025-08-31 10:58:46.468823+05:30)
+2025-08-31 10:58:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:58:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:58:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:58:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:58:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:58:56 IST)" executed successfully
+2025-08-31 10:58:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:59:06 IST)" (scheduled at 2025-08-31 10:58:56.468823+05:30)
+2025-08-31 10:58:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:58:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:58:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:58:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:58:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:59:06 IST)" executed successfully
+2025-08-31 10:59:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:59:16 IST)" (scheduled at 2025-08-31 10:59:06.468823+05:30)
+2025-08-31 10:59:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:59:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:59:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:59:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:59:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:59:16 IST)" executed successfully
+2025-08-31 10:59:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:59:26 IST)" (scheduled at 2025-08-31 10:59:16.468823+05:30)
+2025-08-31 10:59:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:59:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:59:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:59:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:59:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:59:26 IST)" executed successfully
+2025-08-31 10:59:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:59:36 IST)" (scheduled at 2025-08-31 10:59:26.468823+05:30)
+2025-08-31 10:59:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:59:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:59:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:59:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:59:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:59:36 IST)" executed successfully
+2025-08-31 10:59:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:59:46 IST)" (scheduled at 2025-08-31 10:59:36.468823+05:30)
+2025-08-31 10:59:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:59:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:59:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:59:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:59:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:59:46 IST)" executed successfully
+2025-08-31 10:59:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:59:56 IST)" (scheduled at 2025-08-31 10:59:46.468823+05:30)
+2025-08-31 10:59:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:59:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:59:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:59:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:59:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 10:59:56 IST)" executed successfully
+2025-08-31 10:59:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:06 IST)" (scheduled at 2025-08-31 10:59:56.468823+05:30)
+2025-08-31 10:59:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 10:59:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 10:59:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 10:59:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 10:59:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:06 IST)" executed successfully
+2025-08-31 11:00:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:16 IST)" (scheduled at 2025-08-31 11:00:06.468823+05:30)
+2025-08-31 11:00:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:00:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:00:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:00:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:00:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:16 IST)" executed successfully
+2025-08-31 11:00:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:26 IST)" (scheduled at 2025-08-31 11:00:16.468823+05:30)
+2025-08-31 11:00:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:00:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:00:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:00:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:00:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:26 IST)" executed successfully
+2025-08-31 11:00:18 - app.main - INFO - Starting scheduler
+2025-08-31 11:00:18 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-31 11:00:18 - apscheduler.scheduler - INFO - Added job "fetch_daily_pdfs" to job store "default"
+2025-08-31 11:00:18 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-31 11:00:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:36 IST)" (scheduled at 2025-08-31 11:00:26.468823+05:30)
+2025-08-31 11:00:26 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:00:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:00:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:00:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:00:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:36 IST)" executed successfully
+2025-08-31 11:00:28 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:38 IST)" (scheduled at 2025-08-31 11:00:28.525688+05:30)
+2025-08-31 11:00:29 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:00:29 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:00:29 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:00:30 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:00:30 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:00:30 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:00:30 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:00:31 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:00:31 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:00:31 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:00:33 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:00:33 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:00:33 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:38 IST)" executed successfully
+2025-08-31 11:00:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:46 IST)" (scheduled at 2025-08-31 11:00:36.468823+05:30)
+2025-08-31 11:00:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:00:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:00:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:00:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:00:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:46 IST)" executed successfully
+2025-08-31 11:00:38 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:48 IST)" (scheduled at 2025-08-31 11:00:38.525688+05:30)
+2025-08-31 11:00:39 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:00:39 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:00:39 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:00:40 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:00:40 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:00:40 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:00:40 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:00:42 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:00:42 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:00:42 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:00:42 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:00:42 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:00:42 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:48 IST)" executed successfully
+2025-08-31 11:00:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:56 IST)" (scheduled at 2025-08-31 11:00:46.468823+05:30)
+2025-08-31 11:00:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:00:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:00:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:00:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:00:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:56 IST)" executed successfully
+2025-08-31 11:00:48 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:58 IST)" (scheduled at 2025-08-31 11:00:48.525688+05:30)
+2025-08-31 11:00:49 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:00:49 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:00:49 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:00:49 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:00:50 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:00:50 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:00:50 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:00:51 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:00:51 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:00:51 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:00:51 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:00:51 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:00:51 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:00:58 IST)" executed successfully
+2025-08-31 11:00:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:06 IST)" (scheduled at 2025-08-31 11:00:56.468823+05:30)
+2025-08-31 11:00:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:00:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:00:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:00:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:00:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:06 IST)" executed successfully
+2025-08-31 11:00:58 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:08 IST)" (scheduled at 2025-08-31 11:00:58.525688+05:30)
+2025-08-31 11:00:59 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:00:59 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:00:59 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:01:01 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:01:01 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:01:01 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:01:01 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:01:03 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:01:03 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:01:03 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:01:03 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:01:03 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:01:03 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:08 IST)" executed successfully
+2025-08-31 11:01:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:16 IST)" (scheduled at 2025-08-31 11:01:06.468823+05:30)
+2025-08-31 11:01:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:01:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:01:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:01:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:01:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:16 IST)" executed successfully
+2025-08-31 11:01:08 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:18 IST)" (scheduled at 2025-08-31 11:01:08.525688+05:30)
+2025-08-31 11:01:09 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:01:09 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:01:09 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:01:10 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:01:10 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:01:10 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:01:10 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:01:11 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:01:11 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:01:11 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:01:11 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:01:11 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:01:11 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:18 IST)" executed successfully
+2025-08-31 11:01:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:26 IST)" (scheduled at 2025-08-31 11:01:16.468823+05:30)
+2025-08-31 11:01:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:01:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:01:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:01:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:01:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:26 IST)" executed successfully
+2025-08-31 11:01:18 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:28 IST)" (scheduled at 2025-08-31 11:01:18.525688+05:30)
+2025-08-31 11:01:19 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:01:19 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:01:19 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:01:19 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:01:20 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:01:20 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:01:20 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:01:21 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:01:21 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:01:21 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:01:21 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:01:21 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:01:21 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:28 IST)" executed successfully
+2025-08-31 11:01:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:36 IST)" (scheduled at 2025-08-31 11:01:26.468823+05:30)
+2025-08-31 11:01:28 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:01:28 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:01:28 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:01:28 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:01:28 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:36 IST)" executed successfully
+2025-08-31 11:01:28 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:38 IST)" (scheduled at 2025-08-31 11:01:28.525688+05:30)
+2025-08-31 11:01:30 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:01:30 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:01:30 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:01:31 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:01:31 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:01:31 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:01:31 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:01:32 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:01:32 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:01:33 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:01:33 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:01:33 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:01:33 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:38 IST)" executed successfully
+2025-08-31 11:01:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:46 IST)" (scheduled at 2025-08-31 11:01:36.468823+05:30)
+2025-08-31 11:01:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:01:38 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:01:38 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:01:38 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:01:38 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:46 IST)" executed successfully
+2025-08-31 11:01:38 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:48 IST)" (scheduled at 2025-08-31 11:01:38.525688+05:30)
+2025-08-31 11:01:39 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:01:39 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:01:39 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:01:40 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:01:40 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:01:41 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:01:41 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:01:42 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:01:42 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:01:42 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:01:42 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:01:42 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:01:42 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:48 IST)" executed successfully
+2025-08-31 11:01:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:56 IST)" (scheduled at 2025-08-31 11:01:46.468823+05:30)
+2025-08-31 11:01:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:01:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:01:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:01:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:01:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:56 IST)" executed successfully
+2025-08-31 11:01:48 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:58 IST)" (scheduled at 2025-08-31 11:01:48.525688+05:30)
+2025-08-31 11:01:49 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:01:49 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:01:49 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:01:49 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:01:50 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:01:50 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:01:50 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:01:51 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:01:51 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:01:51 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:01:52 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:01:52 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:01:52 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:01:58 IST)" executed successfully
+2025-08-31 11:01:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:06 IST)" (scheduled at 2025-08-31 11:01:56.468823+05:30)
+2025-08-31 11:01:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:01:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:01:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:01:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:01:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:06 IST)" executed successfully
+2025-08-31 11:01:58 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:08 IST)" (scheduled at 2025-08-31 11:01:58.525688+05:30)
+2025-08-31 11:01:59 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:01:59 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:01:59 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:02:00 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:02:00 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:02:00 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:02:00 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:02:01 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:02:01 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:02:02 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:02:02 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:02:02 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:02:02 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:08 IST)" executed successfully
+2025-08-31 11:02:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:16 IST)" (scheduled at 2025-08-31 11:02:06.468823+05:30)
+2025-08-31 11:02:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:02:08 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:02:08 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:02:08 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:02:08 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:16 IST)" executed successfully
+2025-08-31 11:02:08 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:18 IST)" (scheduled at 2025-08-31 11:02:08.525688+05:30)
+2025-08-31 11:02:10 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:02:10 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:02:10 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:02:11 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:02:11 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:02:11 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:02:11 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:02:12 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:02:12 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:02:13 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:02:13 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:02:13 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:02:13 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:18 IST)" executed successfully
+2025-08-31 11:02:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:26 IST)" (scheduled at 2025-08-31 11:02:16.468823+05:30)
+2025-08-31 11:02:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:02:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:02:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:02:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:02:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:26 IST)" executed successfully
+2025-08-31 11:02:18 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:28 IST)" (scheduled at 2025-08-31 11:02:18.525688+05:30)
+2025-08-31 11:02:19 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:02:19 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:02:19 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:02:19 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:02:19 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:02:20 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:02:20 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:02:21 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:02:21 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:02:21 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:02:21 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:02:21 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:02:21 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:28 IST)" executed successfully
+2025-08-31 11:02:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:36 IST)" (scheduled at 2025-08-31 11:02:26.468823+05:30)
+2025-08-31 11:02:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:02:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:02:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:02:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:02:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:36 IST)" executed successfully
+2025-08-31 11:02:28 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:38 IST)" (scheduled at 2025-08-31 11:02:28.525688+05:30)
+2025-08-31 11:02:29 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:02:29 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:02:29 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:02:30 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:02:30 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:02:30 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:02:30 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:02:31 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:02:31 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:02:31 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:02:31 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:02:31 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:02:31 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:38 IST)" executed successfully
+2025-08-31 11:02:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:46 IST)" (scheduled at 2025-08-31 11:02:36.468823+05:30)
+2025-08-31 11:02:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:02:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:02:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:02:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:02:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:46 IST)" executed successfully
+2025-08-31 11:02:38 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:48 IST)" (scheduled at 2025-08-31 11:02:38.525688+05:30)
+2025-08-31 11:02:39 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:02:39 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:02:39 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:02:41 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:02:41 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:02:41 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:02:42 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:02:44 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:02:44 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:02:44 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:02:45 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:02:45 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:02:45 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:48 IST)" executed successfully
+2025-08-31 11:02:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:56 IST)" (scheduled at 2025-08-31 11:02:46.468823+05:30)
+2025-08-31 11:02:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:02:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:02:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:02:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:02:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:56 IST)" executed successfully
+2025-08-31 11:02:48 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:58 IST)" (scheduled at 2025-08-31 11:02:48.525688+05:30)
+2025-08-31 11:02:50 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:02:50 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:02:50 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:02:51 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:02:51 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:02:51 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:02:52 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:02:55 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:02:55 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:02:55 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:02:55 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:02:55 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:02:55 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:02:58 IST)" executed successfully
+2025-08-31 11:02:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:06 IST)" (scheduled at 2025-08-31 11:02:56.468823+05:30)
+2025-08-31 11:02:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:02:58 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:02:58 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:02:58 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:02:58 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:06 IST)" executed successfully
+2025-08-31 11:02:58 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:08 IST)" (scheduled at 2025-08-31 11:02:58.525688+05:30)
+2025-08-31 11:03:00 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:00 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:03:00 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:03:02 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:03:02 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:03:02 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:03:02 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:03:04 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:03:04 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:03:04 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:03:04 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:03:04 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:03:04 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:08 IST)" executed successfully
+2025-08-31 11:03:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:16 IST)" (scheduled at 2025-08-31 11:03:06.468823+05:30)
+2025-08-31 11:03:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:08 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:03:08 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:03:08 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:03:08 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:16 IST)" executed successfully
+2025-08-31 11:03:08 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:18 IST)" (scheduled at 2025-08-31 11:03:08.525688+05:30)
+2025-08-31 11:03:09 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:10 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:03:10 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:03:11 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:03:11 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:03:11 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:03:11 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:03:13 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:03:13 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:03:13 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:03:13 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:03:13 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:03:13 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:18 IST)" executed successfully
+2025-08-31 11:03:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:26 IST)" (scheduled at 2025-08-31 11:03:16.468823+05:30)
+2025-08-31 11:03:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:18 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:03:18 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:03:18 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:03:18 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:26 IST)" executed successfully
+2025-08-31 11:03:18 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:28 IST)" (scheduled at 2025-08-31 11:03:18.525688+05:30)
+2025-08-31 11:03:19 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:19 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:03:19 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:03:20 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:03:20 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:03:20 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:03:21 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:03:22 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:03:22 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:03:22 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:03:22 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:03:22 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:03:22 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:28 IST)" executed successfully
+2025-08-31 11:03:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:36 IST)" (scheduled at 2025-08-31 11:03:26.468823+05:30)
+2025-08-31 11:03:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:03:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:03:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:03:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:36 IST)" executed successfully
+2025-08-31 11:03:28 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:38 IST)" (scheduled at 2025-08-31 11:03:28.525688+05:30)
+2025-08-31 11:03:29 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:29 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:03:29 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:03:30 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:03:31 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:03:31 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:03:31 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:03:32 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:03:32 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:03:32 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:03:32 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:03:32 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:03:32 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:38 IST)" executed successfully
+2025-08-31 11:03:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:46 IST)" (scheduled at 2025-08-31 11:03:36.468823+05:30)
+2025-08-31 11:03:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:03:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:03:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:03:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:46 IST)" executed successfully
+2025-08-31 11:03:38 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:48 IST)" (scheduled at 2025-08-31 11:03:38.525688+05:30)
+2025-08-31 11:03:39 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:39 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:03:39 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:03:40 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:03:40 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:03:40 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:03:40 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:03:41 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:03:41 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:03:41 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:03:41 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:03:41 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:03:41 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:48 IST)" executed successfully
+2025-08-31 11:03:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:56 IST)" (scheduled at 2025-08-31 11:03:46.468823+05:30)
+2025-08-31 11:03:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:03:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:03:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:03:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:56 IST)" executed successfully
+2025-08-31 11:03:48 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:58 IST)" (scheduled at 2025-08-31 11:03:48.525688+05:30)
+2025-08-31 11:03:49 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:49 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:03:49 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:03:49 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:03:50 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:03:50 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:03:50 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:03:51 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:03:51 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:03:51 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:03:51 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:03:51 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:03:51 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:03:58 IST)" executed successfully
+2025-08-31 11:03:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:06 IST)" (scheduled at 2025-08-31 11:03:56.468823+05:30)
+2025-08-31 11:03:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:03:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:03:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:03:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:06 IST)" executed successfully
+2025-08-31 11:03:58 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:08 IST)" (scheduled at 2025-08-31 11:03:58.525688+05:30)
+2025-08-31 11:03:59 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:03:59 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:03:59 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:04:00 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:04:00 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:04:00 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:04:00 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:04:01 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:04:01 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:04:01 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:04:02 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:04:02 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:04:02 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:08 IST)" executed successfully
+2025-08-31 11:04:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:16 IST)" (scheduled at 2025-08-31 11:04:06.468823+05:30)
+2025-08-31 11:04:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:04:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:04:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:04:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:04:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:16 IST)" executed successfully
+2025-08-31 11:04:08 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:18 IST)" (scheduled at 2025-08-31 11:04:08.525688+05:30)
+2025-08-31 11:04:09 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:04:09 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:04:09 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:04:09 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:04:10 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:04:10 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:04:10 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:04:10 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:04:10 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:04:11 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:04:11 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:04:11 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:04:11 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:18 IST)" executed successfully
+2025-08-31 11:04:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:26 IST)" (scheduled at 2025-08-31 11:04:16.468823+05:30)
+2025-08-31 11:04:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:04:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:04:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:04:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:04:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:26 IST)" executed successfully
+2025-08-31 11:04:18 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:28 IST)" (scheduled at 2025-08-31 11:04:18.525688+05:30)
+2025-08-31 11:04:19 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:04:19 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:04:19 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:04:20 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:04:20 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:04:20 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:04:20 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:04:21 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:04:21 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:04:21 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:04:21 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:04:21 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:04:21 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:28 IST)" executed successfully
+2025-08-31 11:04:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:36 IST)" (scheduled at 2025-08-31 11:04:26.468823+05:30)
+2025-08-31 11:04:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:04:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:04:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:04:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:04:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:36 IST)" executed successfully
+2025-08-31 11:04:28 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:38 IST)" (scheduled at 2025-08-31 11:04:28.525688+05:30)
+2025-08-31 11:04:29 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:04:29 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:04:29 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:04:30 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:04:30 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:04:30 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:04:30 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:04:31 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:04:31 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:04:31 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:04:31 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:04:31 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:04:31 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:38 IST)" executed successfully
+2025-08-31 11:04:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:46 IST)" (scheduled at 2025-08-31 11:04:36.468823+05:30)
+2025-08-31 11:04:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:04:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:04:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:04:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:04:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:46 IST)" executed successfully
+2025-08-31 11:04:38 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:48 IST)" (scheduled at 2025-08-31 11:04:38.525688+05:30)
+2025-08-31 11:04:39 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:04:39 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:04:39 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:04:40 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:04:40 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:04:40 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:04:43 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:04:44 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:04:44 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:04:44 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:04:44 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:04:44 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:04:44 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:48 IST)" executed successfully
+2025-08-31 11:04:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:56 IST)" (scheduled at 2025-08-31 11:04:46.468823+05:30)
+2025-08-31 11:04:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:04:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:04:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:04:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:04:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:56 IST)" executed successfully
+2025-08-31 11:04:48 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:58 IST)" (scheduled at 2025-08-31 11:04:48.525688+05:30)
+2025-08-31 11:04:49 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:04:49 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:04:49 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:04:49 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:04:50 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:04:50 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:04:50 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:04:50 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:04:50 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:04:51 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:04:51 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:04:51 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:04:51 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:04:58 IST)" executed successfully
+2025-08-31 11:04:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:06 IST)" (scheduled at 2025-08-31 11:04:56.468823+05:30)
+2025-08-31 11:04:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:04:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:04:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:04:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:04:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:06 IST)" executed successfully
+2025-08-31 11:04:58 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:08 IST)" (scheduled at 2025-08-31 11:04:58.525688+05:30)
+2025-08-31 11:04:59 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:04:59 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:04:59 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:04:59 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:00 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:00 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:05:00 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:05:00 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:01 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:01 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:05:01 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:05:01 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:05:01 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:08 IST)" executed successfully
+2025-08-31 11:05:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:16 IST)" (scheduled at 2025-08-31 11:05:06.468823+05:30)
+2025-08-31 11:05:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:05:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:05:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:05:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:05:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:16 IST)" executed successfully
+2025-08-31 11:05:08 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:18 IST)" (scheduled at 2025-08-31 11:05:08.525688+05:30)
+2025-08-31 11:05:09 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:05:09 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:05:09 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:05:10 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:10 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:10 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:05:10 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:05:11 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:11 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:11 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:05:11 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:05:11 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:05:11 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:18 IST)" executed successfully
+2025-08-31 11:05:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:26 IST)" (scheduled at 2025-08-31 11:05:16.468823+05:30)
+2025-08-31 11:05:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:05:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:05:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:05:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:05:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:26 IST)" executed successfully
+2025-08-31 11:05:18 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:28 IST)" (scheduled at 2025-08-31 11:05:18.525688+05:30)
+2025-08-31 11:05:19 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:05:19 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:05:19 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:05:19 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:20 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:20 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:05:20 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:05:20 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:20 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:21 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:05:21 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:05:21 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:05:21 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:28 IST)" executed successfully
+2025-08-31 11:05:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:36 IST)" (scheduled at 2025-08-31 11:05:26.468823+05:30)
+2025-08-31 11:05:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:05:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:05:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:05:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:05:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:36 IST)" executed successfully
+2025-08-31 11:05:28 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:38 IST)" (scheduled at 2025-08-31 11:05:28.525688+05:30)
+2025-08-31 11:05:29 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:05:29 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:05:29 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:05:30 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:30 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:30 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:05:30 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:05:31 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:31 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:31 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:05:31 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:05:31 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:05:31 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:38 IST)" executed successfully
+2025-08-31 11:05:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:46 IST)" (scheduled at 2025-08-31 11:05:36.468823+05:30)
+2025-08-31 11:05:37 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:05:37 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:05:37 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:05:37 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:05:37 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:46 IST)" executed successfully
+2025-08-31 11:05:38 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:48 IST)" (scheduled at 2025-08-31 11:05:38.525688+05:30)
+2025-08-31 11:05:39 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:05:39 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:05:39 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:05:40 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:40 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:40 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:05:40 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:05:41 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:41 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:41 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:05:41 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:05:41 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:05:41 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:48 IST)" executed successfully
+2025-08-31 11:05:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:56 IST)" (scheduled at 2025-08-31 11:05:46.468823+05:30)
+2025-08-31 11:05:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:05:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:05:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:05:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:05:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:56 IST)" executed successfully
+2025-08-31 11:05:48 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:58 IST)" (scheduled at 2025-08-31 11:05:48.525688+05:30)
+2025-08-31 11:05:49 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:05:49 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:05:49 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:05:50 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:50 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:50 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:05:55 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:05:56 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:56 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:06 IST)" (scheduled at 2025-08-31 11:05:56.468823+05:30)
+2025-08-31 11:05:56 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:05:56 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:05:56 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:05:56 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:05:58 IST)" executed successfully
+2025-08-31 11:05:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:05:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:05:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:05:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:05:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:06 IST)" executed successfully
+2025-08-31 11:05:58 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:08 IST)" (scheduled at 2025-08-31 11:05:58.525688+05:30)
+2025-08-31 11:05:59 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:05:59 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:05:59 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:05:59 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:05:59 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:05:59 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:06:00 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:06:00 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:06:00 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:06:01 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:06:01 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:06:01 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:06:01 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:08 IST)" executed successfully
+2025-08-31 11:06:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:16 IST)" (scheduled at 2025-08-31 11:06:06.468823+05:30)
+2025-08-31 11:06:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:06:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:06:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:06:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:06:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:16 IST)" executed successfully
+2025-08-31 11:06:08 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:18 IST)" (scheduled at 2025-08-31 11:06:08.525688+05:30)
+2025-08-31 11:06:09 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:06:09 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:06:09 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:06:10 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:06:10 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:06:10 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:06:10 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:06:11 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:06:11 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:06:11 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:06:11 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:06:11 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:06:11 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:18 IST)" executed successfully
+2025-08-31 11:06:16 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:26 IST)" (scheduled at 2025-08-31 11:06:16.468823+05:30)
+2025-08-31 11:06:17 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:06:17 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:06:17 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:06:17 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:06:17 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:26 IST)" executed successfully
+2025-08-31 11:06:18 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:28 IST)" (scheduled at 2025-08-31 11:06:18.525688+05:30)
+2025-08-31 11:06:19 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:06:19 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:06:19 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:06:20 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:06:20 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:06:20 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:06:20 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:06:21 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:06:21 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:06:21 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:06:21 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:06:21 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:06:21 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:28 IST)" executed successfully
+2025-08-31 11:06:26 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:36 IST)" (scheduled at 2025-08-31 11:06:26.468823+05:30)
+2025-08-31 11:06:27 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:06:27 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:06:27 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:06:27 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:06:27 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:36 IST)" executed successfully
+2025-08-31 11:06:28 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:38 IST)" (scheduled at 2025-08-31 11:06:28.525688+05:30)
+2025-08-31 11:06:30 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:06:30 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:06:30 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:06:32 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:06:32 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:06:32 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:06:32 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:06:34 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:06:34 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:06:34 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:06:35 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:06:35 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:06:35 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:38 IST)" executed successfully
+2025-08-31 11:06:36 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:46 IST)" (scheduled at 2025-08-31 11:06:36.468823+05:30)
+2025-08-31 11:06:38 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:06:38 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:06:38 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:06:38 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:06:38 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:46 IST)" executed successfully
+2025-08-31 11:06:38 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:48 IST)" (scheduled at 2025-08-31 11:06:38.525688+05:30)
+2025-08-31 11:06:40 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:06:40 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:06:41 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:06:41 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:06:42 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:06:42 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:06:42 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:06:43 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:06:43 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:06:44 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:06:44 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:06:44 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:06:44 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:48 IST)" executed successfully
+2025-08-31 11:06:46 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:56 IST)" (scheduled at 2025-08-31 11:06:46.468823+05:30)
+2025-08-31 11:06:47 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:06:47 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:06:47 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:06:47 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:06:47 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:56 IST)" executed successfully
+2025-08-31 11:06:48 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:58 IST)" (scheduled at 2025-08-31 11:06:48.525688+05:30)
+2025-08-31 11:06:49 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:06:49 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:06:49 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:06:50 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:06:50 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:06:50 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:06:50 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:06:51 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:06:51 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:06:51 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:06:51 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:06:51 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:06:51 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:06:58 IST)" executed successfully
+2025-08-31 11:06:56 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:07:06 IST)" (scheduled at 2025-08-31 11:06:56.468823+05:30)
+2025-08-31 11:06:57 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:06:57 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:06:57 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:06:57 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:06:57 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:07:06 IST)" executed successfully
+2025-08-31 11:06:58 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:07:08 IST)" (scheduled at 2025-08-31 11:06:58.525688+05:30)
+2025-08-31 11:06:59 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:06:59 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.IR+OR+cat%3Acs.HC+OR+cat%3Acs.SE&max_results=2 "HTTP/1.1 200 OK"
+2025-08-31 11:06:59 - app.services.arxiv_client - INFO - Fetched 2 entries from arXiv
+2025-08-31 11:06:59 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:07:00 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:07:00 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/2407.15718v1 "HTTP/1.1 200 OK"
+2025-08-31 11:07:00 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:07:01 - app.services.downloader - INFO - Downloading PDF
+2025-08-31 11:07:01 - httpx - INFO - HTTP Request: GET http://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 301 Moved Permanently"
+2025-08-31 11:07:01 - httpx - INFO - HTTP Request: GET https://arxiv.org/pdf/0908.1193v1 "HTTP/1.1 200 OK"
+2025-08-31 11:07:01 - app.services.downloader - INFO - Saved PDF
+2025-08-31 11:07:01 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:07:01 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:07:08 IST)" executed successfully
+2025-08-31 11:07:06 - apscheduler.executors.default - INFO - Running job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:07:16 IST)" (scheduled at 2025-08-31 11:07:06.468823+05:30)
+2025-08-31 11:07:07 - app.services.arxiv_client - INFO - Querying arXiv API
+2025-08-31 11:07:07 - httpx - INFO - HTTP Request: GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%2Ccs.IR%2Ccs.HC%2Ccs.SE%29+AND+%28%28ti%3ALLM+OR+ti%3ATransformer+OR+ti%3ARAG%29%29&start=0&max_results=2&sortBy=submittedDate&sortOrder=descending "HTTP/1.1 200 OK"
+2025-08-31 11:07:07 - app.services.arxiv_client - INFO - Fetched 0 entries from arXiv
+2025-08-31 11:07:07 - app.scheduler.jobs - INFO - Job completed
+2025-08-31 11:07:07 - apscheduler.executors.default - INFO - Job "fetch_daily_pdfs (trigger: interval[0:00:10], next run at: 2025-08-31 11:07:16 IST)" executed successfully
