@@ -15,7 +15,6 @@ async def lifespan(_app: FastAPI):
     configure_logging()
     logger.info("Starting scheduler")
 
-    #for testing purpose using interval trigger
     scheduler.add_job(fetch_daily_pdfs, trigger=IntervalTrigger(seconds=10), id="arxiv_daily_fetch")
     scheduler.start()
     yield

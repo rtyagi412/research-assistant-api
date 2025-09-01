@@ -8,7 +8,7 @@ from app.utils.common import extract_arxiv_id
 
 logger = logging.getLogger(__name__)
 
-async def fetch_daily_pdfs(dry_run: bool = False) -> dict:
+async def fetch_daily_pdfs() -> dict:
     entries = await fetch_entries()
 
     target_dir = dated_dir(settings.download_dir)
@@ -18,15 +18,12 @@ async def fetch_daily_pdfs(dry_run: bool = False) -> dict:
         if not pdf:
             continue
 
-
         arxiv_id = safe_name(extract_arxiv_id((entry.get("id") or "")))
         dest = target_dir / f"{arxiv_id}.pdf"
 
-        if dry_run:
-            logger.info("DRY RUN would fetch", extra={"pdf": pdf, "dest": str(dest)})
-        else:
-            await download_pdf(pdf, dest)
-            saved.append(str(dest))
+        await download_pdf(pdf, dest)
+        saved.append(str(dest))
+
 
     result = {"found": len(entries), "saved":len(saved), "dir": str(target_dir)}
 
